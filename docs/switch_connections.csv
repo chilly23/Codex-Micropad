@@ -1,0 +1,18 @@
+﻿Reference,Control,Signal_pin_name,Connection
+SW1,AG00,GPA0,Switch to GND; 10k to 3V3
+SW2,AG01,GPA1,Switch to GND; 10k to 3V3
+SW3,AG02,GPA2,Switch to GND; 10k to 3V3
+SW4,AG03,GPA3,Switch to GND; 10k to 3V3
+SW5,AG04,GPA4,Switch to GND; 10k to 3V3
+SW6,AG05,GPA5,Switch to GND; 10k to 3V3
+SW7,ACT06,GPA6,Switch to GND; 10k to 3V3
+SW8,ACT07,GPIO20,Switch to GND; 10k to 3V3
+SW9,ACT08,GPB0,Switch to GND; 10k to 3V3
+SW10,ACT09,GPB1,Switch to GND; 10k to 3V3
+SW11,ACT10,GPB2,Switch to GND; 10k to 3V3
+SW12,ACT11,GPB3,Switch to GND; 10k to 3V3
+SW13,ACT12,GPB4,Switch to GND; 10k to 3V3
+ENC_SW,Dial push,GPB5,Switch to GND; 10k to 3V3
+JOY_SW,Joystick push (if fitted),GPB6,Switch to GND; 10k to 3V3
+IND1,White indicator,GPB7,Output -> 1k -> LED -> GND
+UNUSED,Reserved output,GPA7,Output low; leave unconnected
