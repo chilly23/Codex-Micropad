@@ -1,0 +1,13 @@
+﻿SuperMini_GPIO,Net,Notes
+0,JOY_X,ADC1; divider + filter
+1,JOY_Y,ADC1; divider + filter
+3,IND0,White indicator; 1k series
+4,I2C_SDA,MCP23017 + MPR121
+5,I2C_SCL,100 kHz initial bring-up
+6,ENC_A,10k pull-up; direct input
+7,ENC_B,10k pull-up; direct input
+10,RGB_DATA,AHCT buffer -> 21 LEDs
+20,SW8 / ACT07,Direct switch; 10k pull-up
+21,IND2,White indicator; 1k series
+2 / 8 / 9,RESERVED,Boot straps / onboard LED / BOOT
+18 / 19,ONBOARD USB,Do not route on carrier
