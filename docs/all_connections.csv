@@ -1,0 +1,328 @@
+﻿Block,Net,Reference,Pin_Name,Package_Pin,Notes
+Main rails,V5_SYS,U1,5V,,Header labels; NOT chip or generic header pin numbers
+Main rails,V3V3,U1,3V3,,Header labels; NOT chip or generic header pin numbers
+Main rails,GND,U1,GND,,Header labels; NOT chip or generic header pin numbers
+USB interface,V5_SYS,U1_USB,VBUS,,Existing onboard USB VBUS-to-5V path; retain unmodified. Verify actual board wiring/current rating.
+USB interface,GND,U1_USB,GND,,Existing onboard wiring
+USB interface,USB_D-,U1_USB,D-,,"Existing onboard wiring, retain"
+USB interface,USB_D-,U1,GPIO18,,Existing onboard USB; no carrier trace
+USB interface,USB_D+,U1_USB,D+,,"Existing onboard wiring, retain"
+USB interface,USB_D+,U1,GPIO19,,Existing onboard USB; no carrier trace
+USB interface,ONBOARD_CC1,U1_USB,CC1,,Retain and verify onboard Rd network; no new carrier connection
+USB interface,ONBOARD_CC2,U1_USB,CC2,,Retain and verify onboard Rd network; no new carrier connection
+Reserved,NC,U1,GPIO2,,No carrier load; existing board strap/LED/BOOT remains; NC rows are NOT connected together
+Reserved,NC,U1,GPIO8,,No carrier load; existing board strap/LED/BOOT remains; NC rows are NOT connected together
+Reserved,NC,U1,GPIO9,,No carrier load; existing board strap/LED/BOOT remains; NC rows are NOT connected together
+Controller,JOY_X,U1,GPIO0,,
+Controller,JOY_Y,U1,GPIO1,,
+Controller,IND0,U1,GPIO3,,
+Controller,SDA,U1,GPIO4,,
+Controller,SCL,U1,GPIO5,,
+Controller,ENC_A,U1,GPIO6,,
+Controller,ENC_B,U1,GPIO7,,
+Controller,RGB_DATA,U1,GPIO10,,
+Controller,KEY8,U1,GPIO20,,
+Controller,IND2,U1,GPIO21,,
+Expander,V3V3,U2,VDD,5,
+Expander,GND,U2,VSS,6,
+Expander,SCL,U2,SCL,8,
+Expander,SDA,U2,SDA,9,
+Expander,GND,U2,A0,11,
+Expander,GND,U2,A1,12,
+Expander,GND,U2,A2,13,
+Expander,MCP_RESET,U2,RESET_N,14,
+Expander,GND,U2,EP,29,Thermal pad; DS20001952D QFN pad 29
+Expander,NC,U2,NC,7,Output low for GPA7; interrupts polled; otherwise NC; NC rows are NOT connected together
+Expander,NC,U2,NC,10,Output low for GPA7; interrupts polled; otherwise NC; NC rows are NOT connected together
+Expander,NC,U2,INTB,15,Output low for GPA7; interrupts polled; otherwise NC; NC rows are NOT connected together
+Expander,NC,U2,INTA,16,Output low for GPA7; interrupts polled; otherwise NC; NC rows are NOT connected together
+Expander,NC,U2,GPA7,24,Output low for GPA7; interrupts polled; otherwise NC; NC rows are NOT connected together
+Expander,V3V3,R_RST,1,1,10k
+Expander,MCP_RESET,R_RST,2,2,10k
+Expander,V3V3,C_LOCAL22,1,1,100nF
+Expander,GND,C_LOCAL22,2,2,100nF
+I2C,V3V3,R_I2C1,1,1,4.7k; only one effective pull-up per bus line
+I2C,SDA,R_I2C1,2,2,4.7k; only one effective pull-up per bus line
+I2C,V3V3,R_I2C2,1,1,4.7k; only one effective pull-up per bus line
+I2C,SCL,R_I2C2,2,2,4.7k; only one effective pull-up per bus line
+Keys,KEY1,U2,GPA0,17,
+Keys,KEY1,SW1,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW1,CONTACT_B,,
+Keys,V3V3,R_KEY1,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY1,R_KEY1,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY2,U2,GPA1,18,
+Keys,KEY2,SW2,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW2,CONTACT_B,,
+Keys,V3V3,R_KEY2,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY2,R_KEY2,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY3,U2,GPA2,19,
+Keys,KEY3,SW3,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW3,CONTACT_B,,
+Keys,V3V3,R_KEY3,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY3,R_KEY3,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY4,U2,GPA3,20,
+Keys,KEY4,SW4,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW4,CONTACT_B,,
+Keys,V3V3,R_KEY4,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY4,R_KEY4,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY5,U2,GPA4,21,
+Keys,KEY5,SW5,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW5,CONTACT_B,,
+Keys,V3V3,R_KEY5,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY5,R_KEY5,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY6,U2,GPA5,22,
+Keys,KEY6,SW6,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW6,CONTACT_B,,
+Keys,V3V3,R_KEY6,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY6,R_KEY6,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY7,U2,GPA6,23,
+Keys,KEY7,SW7,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW7,CONTACT_B,,
+Keys,V3V3,R_KEY7,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY7,R_KEY7,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY8,SW8,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW8,CONTACT_B,,
+Keys,V3V3,R_KEY8,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY8,R_KEY8,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY9,U2,GPB0,25,
+Keys,KEY9,SW9,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW9,CONTACT_B,,
+Keys,V3V3,R_KEY9,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY9,R_KEY9,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY10,U2,GPB1,26,
+Keys,KEY10,SW10,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW10,CONTACT_B,,
+Keys,V3V3,R_KEY10,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY10,R_KEY10,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY11,U2,GPB2,27,
+Keys,KEY11,SW11,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW11,CONTACT_B,,
+Keys,V3V3,R_KEY11,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY11,R_KEY11,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY12,U2,GPB3,28,
+Keys,KEY12,SW12,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW12,CONTACT_B,,
+Keys,V3V3,R_KEY12,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY12,R_KEY12,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY13,U2,GPB4,1,
+Keys,KEY13,SW13,CONTACT_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,SW13,CONTACT_B,,
+Keys,V3V3,R_KEY13,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY13,R_KEY13,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY14,U2,GPB5,2,
+Keys,KEY14,ENC1,PUSH_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,ENC1,PUSH_B,,
+Keys,V3V3,R_KEY14,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY14,R_KEY14,2,2,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY15,U2,GPB6,3,
+Keys,KEY15,JOY1,PUSH_A,,Mechanical pad number must be matched to exact purchased footprint
+Keys,GND,JOY1,PUSH_B,,
+Keys,V3V3,R_KEY15,1,1,"10k; joystick push may be absent, retain pull-up"
+Keys,KEY15,R_KEY15,2,2,"10k; joystick push may be absent, retain pull-up"
+Indicators,IND1,U2,GPB7,4,
+Indicators,IND0,R_IND1,1,1,1k
+Indicators,WHITE_A0,R_IND1,2,2,1k
+Indicators,WHITE_A0,LED22,A,,
+Indicators,GND,LED22,K,,
+Indicators,IND1,R_IND2,1,1,1k
+Indicators,WHITE_A1,R_IND2,2,2,1k
+Indicators,WHITE_A1,LED23,A,,
+Indicators,GND,LED23,K,,
+Indicators,IND2,R_IND3,1,1,1k
+Indicators,WHITE_A2,R_IND3,2,2,1k
+Indicators,WHITE_A2,LED24,A,,
+Indicators,GND,LED24,K,,
+Touch,SCL,U3,SCL,2,
+Touch,SDA,U3,SDA,3,
+Touch,GND,U3,ADDR,4,
+Touch,TOUCH_VREG,U3,VREG,5,
+Touch,GND,U3,VSS,6,
+Touch,TOUCH_REXT,U3,REXT,7,
+Touch,TOUCH_ELE0,U3,ELE0,8,
+Touch,V3V3,U3,VDD,20,
+Touch,NC,U3,IRQ,1,Leave unconnected; NC rows are NOT connected together
+Touch,NC,U3,ELE1,9,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE2,10,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE3,11,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE4,12,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE5,13,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE6,14,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE7,15,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE8,16,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE9,17,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE10,18,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,NC,U3,ELE11,19,Disable unused electrode in firmware; NC rows are NOT connected together
+Touch,TOUCH_ELE0,TP_TOUCH,COPPER,,"Custom PCB electrode, not purchased component"
+Touch,TOUCH_REXT,R_TOUCH,1,1,75k 1%
+Touch,GND,R_TOUCH,2,2,75k 1%
+Touch,TOUCH_VREG,C_TOUCH_REG,1,1,100nF
+Touch,GND,C_TOUCH_REG,2,2,100nF
+Touch,V3V3,C_TOUCH_VDD,1,1,100nF
+Touch,GND,C_TOUCH_VDD,2,2,100nF
+Joystick,V3V3,JOY1,X_HIGH,,
+Joystick,GND,JOY1,X_LOW,,
+Joystick,JOY_X_RAW,JOY1,X_WIPER,,
+Joystick,JOY_X_RAW,R_JOY_TOP1,1,1,10k
+Joystick,JOY_X,R_JOY_TOP1,2,2,10k
+Joystick,JOY_X,R_JOY_BOTTOM1,1,1,20k
+Joystick,GND,R_JOY_BOTTOM1,2,2,20k
+Joystick,JOY_X,C_ADC1,1,1,100nF
+Joystick,GND,C_ADC1,2,2,100nF
+Joystick,V3V3,JOY1,Y_HIGH,,
+Joystick,GND,JOY1,Y_LOW,,
+Joystick,JOY_Y_RAW,JOY1,Y_WIPER,,
+Joystick,JOY_Y_RAW,R_JOY_TOP2,1,1,10k
+Joystick,JOY_Y,R_JOY_TOP2,2,2,10k
+Joystick,JOY_Y,R_JOY_BOTTOM2,1,1,20k
+Joystick,GND,R_JOY_BOTTOM2,2,2,20k
+Joystick,JOY_Y,C_ADC2,1,1,100nF
+Joystick,GND,C_ADC2,2,2,100nF
+Encoder,ENC_A,ENC1,A,,
+Encoder,V3V3,R_ENC1,1,1,10k
+Encoder,ENC_A,R_ENC1,2,2,10k
+Encoder,ENC_B,ENC1,B,,
+Encoder,V3V3,R_ENC2,1,1,10k
+Encoder,ENC_B,R_ENC2,2,2,10k
+Encoder,GND,ENC1,COMMON,,
+RGB,GND,U4,OE_N,1,
+RGB,RGB_DATA,U4,A,2,
+RGB,GND,U4,GND,3,
+RGB,RGB_BUFFER,U4,Y,4,
+RGB,V5_SYS,U4,VCC,5,
+RGB,RGB_DATA,R_RGB_PD,1,1,10k
+RGB,GND,R_RGB_PD,2,2,10k
+RGB,RGB_BUFFER,R_RGB_SER,1,1,330 ohm
+RGB,RGB_IN1,R_RGB_SER,2,2,330 ohm
+RGB,V5_SYS,C_LOCAL23,1,1,100nF
+RGB,GND,C_LOCAL23,2,2,100nF
+RGB,V5_SYS,LED1,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED1,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN1,LED1,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN2,LED1,DOUT,,
+RGB,V5_SYS,C_LOCAL1,1,1,100nF
+RGB,GND,C_LOCAL1,2,2,100nF
+RGB,V5_SYS,LED2,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED2,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN2,LED2,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN3,LED2,DOUT,,
+RGB,V5_SYS,C_LOCAL2,1,1,100nF
+RGB,GND,C_LOCAL2,2,2,100nF
+RGB,V5_SYS,LED3,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED3,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN3,LED3,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN4,LED3,DOUT,,
+RGB,V5_SYS,C_LOCAL3,1,1,100nF
+RGB,GND,C_LOCAL3,2,2,100nF
+RGB,V5_SYS,LED4,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED4,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN4,LED4,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN5,LED4,DOUT,,
+RGB,V5_SYS,C_LOCAL4,1,1,100nF
+RGB,GND,C_LOCAL4,2,2,100nF
+RGB,V5_SYS,LED5,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED5,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN5,LED5,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN6,LED5,DOUT,,
+RGB,V5_SYS,C_LOCAL5,1,1,100nF
+RGB,GND,C_LOCAL5,2,2,100nF
+RGB,V5_SYS,LED6,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED6,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN6,LED6,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN7,LED6,DOUT,,
+RGB,V5_SYS,C_LOCAL6,1,1,100nF
+RGB,GND,C_LOCAL6,2,2,100nF
+RGB,V5_SYS,LED7,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED7,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN7,LED7,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN8,LED7,DOUT,,
+RGB,V5_SYS,C_LOCAL7,1,1,100nF
+RGB,GND,C_LOCAL7,2,2,100nF
+RGB,V5_SYS,LED8,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED8,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN8,LED8,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN9,LED8,DOUT,,
+RGB,V5_SYS,C_LOCAL8,1,1,100nF
+RGB,GND,C_LOCAL8,2,2,100nF
+RGB,V5_SYS,LED9,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED9,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN9,LED9,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN10,LED9,DOUT,,
+RGB,V5_SYS,C_LOCAL9,1,1,100nF
+RGB,GND,C_LOCAL9,2,2,100nF
+RGB,V5_SYS,LED10,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED10,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN10,LED10,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN11,LED10,DOUT,,
+RGB,V5_SYS,C_LOCAL10,1,1,100nF
+RGB,GND,C_LOCAL10,2,2,100nF
+RGB,V5_SYS,LED11,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED11,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN11,LED11,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN12,LED11,DOUT,,
+RGB,V5_SYS,C_LOCAL11,1,1,100nF
+RGB,GND,C_LOCAL11,2,2,100nF
+RGB,V5_SYS,LED12,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED12,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN12,LED12,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN13,LED12,DOUT,,
+RGB,V5_SYS,C_LOCAL12,1,1,100nF
+RGB,GND,C_LOCAL12,2,2,100nF
+RGB,V5_SYS,LED13,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED13,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN13,LED13,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN14,LED13,DOUT,,
+RGB,V5_SYS,C_LOCAL13,1,1,100nF
+RGB,GND,C_LOCAL13,2,2,100nF
+RGB,V5_SYS,LED14,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED14,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN14,LED14,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN15,LED14,DOUT,,
+RGB,V5_SYS,C_LOCAL14,1,1,100nF
+RGB,GND,C_LOCAL14,2,2,100nF
+RGB,V5_SYS,LED15,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED15,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN15,LED15,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN16,LED15,DOUT,,
+RGB,V5_SYS,C_LOCAL15,1,1,100nF
+RGB,GND,C_LOCAL15,2,2,100nF
+RGB,V5_SYS,LED16,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED16,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN16,LED16,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN17,LED16,DOUT,,
+RGB,V5_SYS,C_LOCAL16,1,1,100nF
+RGB,GND,C_LOCAL16,2,2,100nF
+RGB,V5_SYS,LED17,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED17,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN17,LED17,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN18,LED17,DOUT,,
+RGB,V5_SYS,C_LOCAL17,1,1,100nF
+RGB,GND,C_LOCAL17,2,2,100nF
+RGB,V5_SYS,LED18,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED18,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN18,LED18,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN19,LED18,DOUT,,
+RGB,V5_SYS,C_LOCAL18,1,1,100nF
+RGB,GND,C_LOCAL18,2,2,100nF
+RGB,V5_SYS,LED19,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED19,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN19,LED19,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN20,LED19,DOUT,,
+RGB,V5_SYS,C_LOCAL19,1,1,100nF
+RGB,GND,C_LOCAL19,2,2,100nF
+RGB,V5_SYS,LED20,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED20,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN20,LED20,DIN,,Match exact reel datasheet pad orientation
+RGB,RGB_IN21,LED20,DOUT,,
+RGB,V5_SYS,C_LOCAL20,1,1,100nF
+RGB,GND,C_LOCAL20,2,2,100nF
+RGB,V5_SYS,LED21,VDD,,Match exact reel datasheet pad orientation
+RGB,GND,LED21,GND,,Match exact reel datasheet pad orientation
+RGB,RGB_IN21,LED21,DIN,,Match exact reel datasheet pad orientation
+RGB,NC,LED21,DOUT,,Leave unconnected; NC rows are NOT connected together
+RGB,V5_SYS,C_LOCAL21,1,1,100nF
+RGB,GND,C_LOCAL21,2,2,100nF
+Main rails,V5_SYS,C_BULK,1,1,10uF; assess total USB inrush
+Main rails,GND,C_BULK,2,2,10uF; assess total USB inrush
+Test pads,V5_SYS,TP_V5_SYS,PAD,,Custom exposed copper pad; no purchased part
+Test pads,V3V3,TP_V3V3,PAD,,Custom exposed copper pad; no purchased part
+Test pads,GND,TP_GND,PAD,,Custom exposed copper pad; no purchased part
