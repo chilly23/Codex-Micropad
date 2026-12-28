@@ -1,0 +1,15 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+build/
+target/
+.dart_tool/
+.gradle/
+*.log
+.env
+*.jks
+*.keystore
+key.properties
+local.properties
