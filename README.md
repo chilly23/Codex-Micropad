@@ -8,7 +8,7 @@ A USB-powered control pad built around the ESP32-C3 SuperMini. Keys, joystick, e
 - `src/Layout/`, `src/Images/`, `src/3D Models/`: board previews and mechanical model.
 - `docs/`: wiring, parts and design notes.
 
-![Board top](src/Layout/Top%20layer.png)
+![Board top](src/Images/1.png)
 
 Use the onboard USB-C supply. Review the wiring and verify footprints before ordering boards. Fabrication exports are included; their presence does not establish electrical validation. Older design notes may describe an earlier unrouted stage. ESP32-C3 USB is Serial/JTAG, not native USB HID; wireless input requires firmware.
 
